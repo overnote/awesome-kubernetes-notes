@@ -193,8 +193,10 @@
     
 ## 学习链接
 #### 文档
+* [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense.
 * [Kubernetes官网教程](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/)
 * [Kubernetes中文社区](https://www.kubernetes.org.cn/k8s)
+* [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline with visual dashboard, one-click install, and auto-update.
 * [从Kubernetes到Cloud Native](https://jimmysong.io/kubernetes-handbook/cloud-native/from-kubernetes-to-cloud-native.html)
 * [Kubernetes Handbook](https://www.bookstack.cn/read/feiskyer-kubernetes-handbook/appendix-ecosystem.md)
 * [Kubernetes从入门到实战](https://www.kancloud.cn/huyipow/kubernetes/722822)
