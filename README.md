@@ -193,6 +193,7 @@
     
 ## 学习链接
 #### 文档
+* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Autonomous AI pentesting platform (GPL-3.0) covering web, AD and Kubernetes, where the LLM never sees real IPs or credentials (local privacy gateway).
 * [Kubernetes官网教程](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/)
 * [Kubernetes中文社区](https://www.kubernetes.org.cn/k8s)
 * [从Kubernetes到Cloud Native](https://jimmysong.io/kubernetes-handbook/cloud-native/from-kubernetes-to-cloud-native.html)
